@@ -1,0 +1,27 @@
+ body {
+            background-color: #fff;
+        }
+
+        .head {
+            text-align: center;
+            margin: 40px 0;
+            font-family: 'Raleway', sans-serif;
+            font-size: 40px;
+            font-weight: 400;
+            /* matches screenshot */
+            letter-spacing: 4px;
+            /* adds elegant spacing */
+            text-transform: uppercase;
+            color: #9E8844;
+            /* exact color from screenshot */
+        }
+
+
+        .video-container-yt {
+            margin-bottom: 40px;
+        }
+
+        iframe {
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+        }
